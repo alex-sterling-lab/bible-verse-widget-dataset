@@ -1,0 +1,42 @@
+[
+ {
+  "key": "comfort",
+  "title": "Comfort",
+  "desc": "In a hard moment"
+ },
+ {
+  "key": "anxiety",
+  "title": "Anxiety",
+  "desc": "When you feel uneasy"
+ },
+ {
+  "key": "gratitude",
+  "title": "Gratitude",
+  "desc": "Noticing the good"
+ },
+ {
+  "key": "family",
+  "title": "Family",
+  "desc": "Love and those close"
+ },
+ {
+  "key": "work",
+  "title": "Work",
+  "desc": "Work and decisions"
+ },
+ {
+  "key": "forgiveness",
+  "title": "Forgiveness",
+  "desc": "Letting go"
+ },
+ {
+  "key": "hope",
+  "title": "Hope",
+  "desc": "When it is hard to believe"
+ },
+ {
+  "key": "faith",
+  "title": "Faith",
+  "desc": "Trust and footing"
+ }
+]

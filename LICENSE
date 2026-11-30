@@ -1,0 +1,8 @@
+This repository uses two licenses. See LICENSE-DATA and LICENSE-CODE.
+
+  data/            -> CC0 1.0 Universal (see LICENSE-DATA)
+  docs/, scripts/  -> MIT (see LICENSE-CODE)
+
+The Bible text itself (World English Bible) is in the Public Domain; see
+data/SOURCES.md for the exact terms, including the "World English Bible"
+trademark note.
